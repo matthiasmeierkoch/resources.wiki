@@ -1,19 +1,18 @@
 # Beispiele:
 
 ### Paralax Effects: 
-* https://www.swiss.com/404 
+* [Swiss 404](https://www.swiss.com/404 
 * [RONIN Amsterdam](https://www.roninamsterdam.com/)
-* Diverse Layers: [Red Collar digital agency](http://redcollar.digital/)
 
 
 ### Video 
 * [Home - Hinderling Volkart](https://www.hinderlingvolkart.com/) 
-* [Startseite | mexan AG - TYPO3 Magento Online Agentur, Luzern](https://mexan.ch/)
+* [Startseite | Mexan AG](https://mexan.ch/)
 
 
 ### Illustrations
 * [Willkommen bei Namics](https://www.namics.com/) 
-*  [3AP – We strive for the top](https://3ap.ch/)
+* [3AP – We strive for the top](https://3ap.ch/)
 * [UNOPS](https://www.unops.org/)
 
 
@@ -40,6 +39,7 @@
 ### Works / Showreel
 * [Interactive Things](https://www.interactivethings.com/) / https://www.notch-interactive.com/de/
 * [TBWAZürich - Die Kreativagentur mit disruptiven Lösungen](https://www.tbwa.ch/)
+* [Red Collar digital agency](http://redcollar.digital/)
 
 ### Animations
 * [Discover the world’s best design practices—DesignBetter.Co](https://www.designbetter.co/)
