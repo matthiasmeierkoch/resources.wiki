@@ -50,6 +50,7 @@
 * [Nicolas Lanthemann — Experience Designer](http://vanderlanth.io/)
 * [Joe Coleman](https://getcoleman.com/)
 * [Wolfgang Beinert | Grafikdesigner und Typograf : Berlin](https://www.beinert.net/#)
+* [Tobias Sahlin]( http://tobiasahlin.com/)
 
 
 ### Logo
