@@ -18,3 +18,4 @@
 * [auwää studio](https://auwaa.ch/)
 * [Scholtysik](https://scholtysik.ch/)
 * [Station](https://www.station.ch/de)
+* [Zeix](http://www.zeix.com/)
