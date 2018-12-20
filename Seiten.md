@@ -28,6 +28,7 @@
 * [Animated Background Headers | Demo 1](https://tympanus.net/Development/AnimatedHeaderBackgrounds/index.html)
 * [Aymo - Home](https://www.aymo.ch/de/)
 * [Niederer Kraft Frey](https://www.nkf.ch/) 
+* [Sygnum](https://www.sygnum.com/)
 
 
 ### Fullsize Picture
