@@ -46,12 +46,14 @@
 * [Discover the world’s best design practices—DesignBetter.Co](https://www.designbetter.co/)
 
 
-### CV’s
+### Portfolios
 * [Jonny McLaughlin](https://jonny.wtf/)
 * [Nicolas Lanthemann — Experience Designer](http://vanderlanth.io/)
 * [Joe Coleman](https://getcoleman.com/)
 * [Wolfgang Beinert | Grafikdesigner und Typograf : Berlin](https://www.beinert.net/#)
 * [Tobias Sahlin]( http://tobiasahlin.com/)
+* [Mathis Biabiany]( http://mathis-biabiany.fr/)
+* [Lionel Durimel]( https://durimel.io/nel)
 
 
 ### Logo
